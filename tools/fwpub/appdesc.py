@@ -98,11 +98,32 @@ def parse(data):
     if hash_appended:
         body = data[:csum_off + 1]
         out["digest_ok"] = data[csum_off + 1:csum_off + 33] == hashlib.sha256(body).digest()
-        out["trailer_ok"] = len(data) == csum_off + 33
+        end = csum_off + 33
     else:
         out["digest_ok"] = None
-        out["trailer_ok"] = len(data) == csum_off + 1
+        end = csum_off + 1
+    out["signed"] = _signature_tail(data, end)
+    out["trailer_ok"] = len(data) == end or out["signed"]
     return out
+
+
+SIG_SECTOR = 4096
+SBV2_MAGIC = 0xE7
+
+
+def _signature_tail(data, end):
+    """True when the bytes after the image are a Secure Boot v2 signature
+    sector as `espsecure sign_data --version 2` appends it (the firmware's
+    ota_sig.h): 0xFF padding to the next 4 KB boundary, then exactly one
+    4 KB sector whose first block starts with the SBv2 magic byte. The
+    signature itself is checked by the firmware and tools/fw_sign.py; this
+    only accepts the shape, so a signed release image passes validation."""
+    sector = (end + SIG_SECTOR - 1) // SIG_SECTOR * SIG_SECTOR
+    if len(data) != sector + SIG_SECTOR:
+        return False
+    if any(c != 0xFF for c in data[end:sector]):
+        return False
+    return data[sector] == SBV2_MAGIC
 
 
 def verify(data):

@@ -1,3 +1,11 @@
+> **This is the release list of the `volt-build` fork, not MeatPi's.** A WiCAN PRO whose **base_url** is `https://raw.githubusercontent.com/overkillthemighty/meatpi-devices/main/` gets its updates from here.
+>
+> - The fork's releases are added to `wican_pro/firmware/manifest.json` (the `alfa` channel), and their images are this repository's release assets.
+> - They are signed with the fork's key (digest `31a7925eca018be5e1b9dc7f26499e29c3069755b28839514964d4011dfa2399`).
+> - MeatPi's older entries are kept, so the history stays visible. They are never offered as an update to a newer fork build.
+>
+> The firmware source is [overkillthemighty/wican-fw `volt-build`](https://github.com/overkillthemighty/wican-fw/tree/volt-build), and its [FORK.md](https://github.com/overkillthemighty/wican-fw/blob/volt-build/FORK.md) explains how the repositories fit together. MeatPi's own list is [meatpiHQ/meatpi-devices](https://github.com/meatpiHQ/meatpi-devices).
+
 # MeatPi Device Catalog
 
 The living source of **device-type definitions** for the
