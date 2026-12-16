@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-15T23:29:59Z",
+  "updated": "2026-12-16T17:44:15Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,10 +13,48 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1701"
+      "latest": "6.0.0-beta.1702"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.1702",
+      "fw_version": "6.0.0-beta.1702",
+      "fw_build": "v6.0.0p-beta.1702",
+      "commit": "f0af85d6ccc16d4aa3d229c19ccf334cb7599088",
+      "tag": "v6.0.0p-beta.1702",
+      "channel": "alfa",
+      "date": "2026-12-16",
+      "summary": "Commands work while the chip is parked, setvalue() for scripts, and two web page fixes.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.1702.md",
+      "image": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1702/wican-fw_obd_pro_v6.0.0-beta.1702.bin",
+        "size": 4612096,
+        "sha256": "d57bc48c44afda50ee9a776bed13e94d4d45bb94648b85809e97223ad93778bb",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1702/wican-fw_obd_pro_v6.0.0-beta.1702.zip",
+        "size": 2849285,
+        "sha256": "5c79266ad37d5db8182beef7ea49296e508ea242067b281d338ae338bedfb615"
+      },
+      "bootloader": {
+        "sha256": "c47011ae2ea6cd7b48366ba035ba654607869fd52f395c8a2931e54fe71024b3"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.1701",
       "fw_version": "6.0.0-beta.1701",
