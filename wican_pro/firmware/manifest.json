@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-18T03:26:30Z",
+  "updated": "2026-12-18T04:09:04Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,10 +13,48 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1706"
+      "latest": "6.0.0-beta.1901"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.1901",
+      "fw_version": "6.0.0-beta.1901",
+      "fw_build": "v6.0.0p-beta.1901",
+      "commit": "303f87fb53f5f8302f4d71c2ba4a3786e9cf5622",
+      "tag": "v6.0.0p-beta.1901",
+      "channel": "alfa",
+      "date": "2026-12-18",
+      "summary": "MeatPi's 6.0.0-beta.19 merged in, without the mandatory admin password. Add-ons and the mesh link are unchanged.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.1901.md",
+      "image": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1901/wican-fw_obd_pro_v6.0.0-beta.1901.bin",
+        "size": 4718592,
+        "sha256": "937a4ea3b18d35b56f827dd6f728e214a1979f485bb194fd913469f8eec3b023",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1901/wican-fw_obd_pro_v6.0.0-beta.1901.zip",
+        "size": 2917321,
+        "sha256": "5d1fc36bd7943112e39100d6535492da046c898917996ece7681ec958f5b7713"
+      },
+      "bootloader": {
+        "sha256": "542da2aa8c4acd697a20ccdbca32e6a1db31c0154030640798f61f474540375e"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.1706",
       "fw_version": "6.0.0-beta.1706",
