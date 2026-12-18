@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-18T21:18:42Z",
+  "updated": "2026-12-18T22:24:08Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,10 +13,48 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1905"
+      "latest": "6.0.0-beta.1906"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.1906",
+      "fw_version": "6.0.0-beta.1906",
+      "fw_build": "v6.0.0p-beta.1906",
+      "commit": "0113efd4aea6fcfbf698230a652705a75b7e40a1",
+      "tag": "v6.0.0p-beta.1906",
+      "channel": "alfa",
+      "date": "2026-12-18",
+      "summary": "Uninstall asks whether to keep an add-on's settings, leftover settings can be listed and removed, and saved settings are checked at start.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.1906.md",
+      "image": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1906/wican-fw_obd_pro_v6.0.0-beta.1906.bin",
+        "size": 4734976,
+        "sha256": "c1ff3c948d046e2d3f1cb712a29a6cb708974ac26f3d013a3c54f22d976fc76e",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1906/wican-fw_obd_pro_v6.0.0-beta.1906.zip",
+        "size": 2927731,
+        "sha256": "d7c5967757a61dfa7824cf193de875006c9c5290837958bbfd3b1f47995d4ddd"
+      },
+      "bootloader": {
+        "sha256": "418d9242244ac64732a6947c8d980682d6807fabe47f23dee876e68051d853f6"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.1905",
       "fw_version": "6.0.0-beta.1905",
@@ -876,35 +914,6 @@
       },
       "bootloader": {
         "sha256": "c07fbff32d0bf85ddd598ba22a44fb39a7cdab1443918e3d290549e83e5fb430"
-      },
-      "layout": {
-        "md5": "35c16cb5677477a27c662bd912582329",
-        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
-      },
-      "layout_from": {
-        "225242e6822a60aa93a9a67abd9442ed": {
-          "migration": "wipe",
-          "wipes": [
-            "storage"
-          ]
-        }
-      },
-      "yanked": false
-    },
-    {
-      "version": "6.0.0-alfa.6",
-      "fw_version": "v6.00p_alfa-06",
-      "commit": "b1adc7ea17ea55e6c42072d084752f81be13b041",
-      "tag": "v6.00p_alfa-06",
-      "channel": "alfa",
-      "date": "2026-10-16",
-      "summary": "Sixth alfa of the v6 firmware: new UI, Quick Setup, DBC signals, scripting, UDS tools, J2534, VPN, USB devices.",
-      "notes": "wican_pro/firmware/notes/6.0.0-alfa.6.md",
-      "image": {
-        "url": "https://github.com/meatpiHQ/wican-fw/releases/download/v6.00p_alfa-06/wican-fw_obd_pro_v600p_alfa-06.bin",
-        "size": 3764768,
-        "sha256": "e72cd7c7da75f23de3ee3417d27cc6db5ba4e1b313e73b74590c057e9735efd5",
-        "project_name": "wican-fw_obd_pro_v600p_alfa-06"
       },
       "layout": {
         "md5": "35c16cb5677477a27c662bd912582329",
