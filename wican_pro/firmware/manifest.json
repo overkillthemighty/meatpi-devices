@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-18T07:53:29Z",
+  "updated": "2026-12-18T16:32:45Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,10 +13,48 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1902"
+      "latest": "6.0.0-beta.1903"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.1903",
+      "fw_version": "6.0.0-beta.1903",
+      "fw_build": "v6.0.0p-beta.1903",
+      "commit": "e8a200218dbe58112b7efe66ffa71aa3a193ec7a",
+      "tag": "v6.0.0p-beta.1903",
+      "channel": "alfa",
+      "date": "2026-12-18",
+      "summary": "Recovery mode in two levels before the park, rules kept at boot, a park that retries, and an off switch on the SD card.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.1903.md",
+      "image": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1903/wican-fw_obd_pro_v6.0.0-beta.1903.bin",
+        "size": 4722688,
+        "sha256": "f39cff2fed5e3c00dcd97264375f4e816788dad5732925b92986175d2ae20218",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1903/wican-fw_obd_pro_v6.0.0-beta.1903.zip",
+        "size": 2920897,
+        "sha256": "8029fd75e91ccc0213a1e777f67796ea427cc4932c73b52094ae0cdac46ca688"
+      },
+      "bootloader": {
+        "sha256": "fadd9e21d1b0595341f9e9ef5f796ff29a4dc4f06c1d921c0f93c01149d91709"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.1902",
       "fw_version": "6.0.0-beta.1902",
