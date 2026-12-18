@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-18T16:32:45Z",
+  "updated": "2026-12-18T17:42:58Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,10 +13,48 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1903"
+      "latest": "6.0.0-beta.1904"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.1904",
+      "fw_version": "6.0.0-beta.1904",
+      "fw_build": "v6.0.0p-beta.1904",
+      "commit": "4fde0aa4ffbc975411eec833fe4d4ec56a27570a",
+      "tag": "v6.0.0p-beta.1904",
+      "channel": "alfa",
+      "date": "2026-12-18",
+      "summary": "Fixes the add-on crash of 2026-12-18. A script that uses a builtin's name, such as def open(), no longer resets the unit.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.1904.md",
+      "image": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1904/wican-fw_obd_pro_v6.0.0-beta.1904.bin",
+        "size": 4722688,
+        "sha256": "34b8c5896d3e93b04197e6ddf3399aaf995369d2367f1826460891ca34e88970",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1904/wican-fw_obd_pro_v6.0.0-beta.1904.zip",
+        "size": 2920984,
+        "sha256": "dc5ae599dc17377e99eeba8b7fc6a64a19ba1ce9184cb87fba11c9e3da94c100"
+      },
+      "bootloader": {
+        "sha256": "b493dee707eb8dfe08afc147bae5024c441dec5fd1e5e6d452015ff2401626e6"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.1903",
       "fw_version": "6.0.0-beta.1903",
