@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-18T23:18:05Z",
+  "updated": "2026-12-18T23:42:52Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,10 +13,48 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1907"
+      "latest": "6.0.0-beta.1908"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.1908",
+      "fw_version": "6.0.0-beta.1908",
+      "fw_build": "v6.0.0p-beta.1908",
+      "commit": "6a51a282d2a93f3064f66c547014ebb8865625e5",
+      "tag": "v6.0.0p-beta.1908",
+      "channel": "alfa",
+      "date": "2026-12-18",
+      "summary": "Fixes the new Add-ons web page, which could not read the add-on list in 6.0.0-beta.1907.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.1908.md",
+      "image": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1908/wican-fw_obd_pro_v6.0.0-beta.1908.bin",
+        "size": 4734976,
+        "sha256": "3ae0fa768c1c9b84fc4506abdb6eeb4f09654e0322b20f5c6b5e56da57ed68b0",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1908/wican-fw_obd_pro_v6.0.0-beta.1908.zip",
+        "size": 2928854,
+        "sha256": "a6a218f9f909f8ef65c9dd5b6150ec8781a556d076f2d7b84dc99d57e9fd4176"
+      },
+      "bootloader": {
+        "sha256": "b064d000f5e8a8e4dace9702342004195776b10283bcac9b898dffb6ada366bb"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.1907",
       "fw_version": "6.0.0-beta.1907",
@@ -876,44 +914,6 @@
       },
       "bootloader": {
         "sha256": "ed8aec43859990915f88d943ba5d6b497a1e422637600da388f5eb7546319f27"
-      },
-      "layout": {
-        "md5": "35c16cb5677477a27c662bd912582329",
-        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
-      },
-      "layout_from": {
-        "225242e6822a60aa93a9a67abd9442ed": {
-          "migration": "wipe",
-          "wipes": [
-            "storage"
-          ]
-        }
-      },
-      "yanked": false
-    },
-    {
-      "version": "6.0.0-beta.2",
-      "fw_version": "6.0.0-beta.2",
-      "fw_build": "v6.0.0p-beta.2",
-      "commit": "418a35b980c704f3e7dc1ba55b644eb160306437",
-      "tag": "v6.0.0p-beta.2",
-      "channel": "beta",
-      "date": "2026-10-21",
-      "summary": "Second beta of v6: fixes the Home Assistant crash loop of beta.1, the freeze at the start of an update and a WebSocket connect race.",
-      "notes": "wican_pro/firmware/notes/6.0.0-beta.2.md",
-      "image": {
-        "url": "https://github.com/meatpiHQ/meatpi-devices/releases/download/wican_pro-6.0.0-beta.2/wican-fw_obd_pro_v6.0.0-beta.2.bin",
-        "size": 3833040,
-        "sha256": "4701e5f17e3c018b1c4acd8f04b59c13387a8f6f75c3053de0ce71510dd31359",
-        "project_name": "wican-fw_obd_pro"
-      },
-      "flash_zip": {
-        "url": "https://github.com/meatpiHQ/meatpi-devices/releases/download/wican_pro-6.0.0-beta.2/wican-fw_obd_pro_v6.0.0-beta.2.zip",
-        "size": 2326967,
-        "sha256": "559686c16d221fcef298278eff5a7a0a00aa20c50c747f7a99c6ce4768e13b12"
-      },
-      "bootloader": {
-        "sha256": "c07fbff32d0bf85ddd598ba22a44fb39a7cdab1443918e3d290549e83e5fb430"
       },
       "layout": {
         "md5": "35c16cb5677477a27c662bd912582329",
