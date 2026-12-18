@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-18T22:24:08Z",
+  "updated": "2026-12-18T23:18:05Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,10 +13,48 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1906"
+      "latest": "6.0.0-beta.1907"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.1907",
+      "fw_version": "6.0.0-beta.1907",
+      "fw_build": "v6.0.0p-beta.1907",
+      "commit": "6dd4004e068bb7dcc1aa9b5f32d9618008a0c6e0",
+      "tag": "v6.0.0p-beta.1907",
+      "channel": "alfa",
+      "date": "2026-12-18",
+      "summary": "A new Add-ons web page lists installed add-ons, uninstalls them with a keep or delete settings choice, and removes leftover settings.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.1907.md",
+      "image": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1907/wican-fw_obd_pro_v6.0.0-beta.1907.bin",
+        "size": 4734976,
+        "sha256": "ab1c7258e30ab57f592a69b7fd22e514ee03e310c66d5039dd98e013c1c23d2b",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1907/wican-fw_obd_pro_v6.0.0-beta.1907.zip",
+        "size": 2928849,
+        "sha256": "648ed4e76146c970652355b4afc40d18cef3c60e81b624c50def5fdf4168e69f"
+      },
+      "bootloader": {
+        "sha256": "af807304bcd2205c6faa849a7cb2d0c55fb0eb395b742110b50993501cd7fe73"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.1906",
       "fw_version": "6.0.0-beta.1906",
@@ -873,44 +911,6 @@
         "url": "https://github.com/meatpiHQ/meatpi-devices/releases/download/wican_pro-6.0.0-beta.2/wican-fw_obd_pro_v6.0.0-beta.2.zip",
         "size": 2326967,
         "sha256": "559686c16d221fcef298278eff5a7a0a00aa20c50c747f7a99c6ce4768e13b12"
-      },
-      "bootloader": {
-        "sha256": "c07fbff32d0bf85ddd598ba22a44fb39a7cdab1443918e3d290549e83e5fb430"
-      },
-      "layout": {
-        "md5": "35c16cb5677477a27c662bd912582329",
-        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
-      },
-      "layout_from": {
-        "225242e6822a60aa93a9a67abd9442ed": {
-          "migration": "wipe",
-          "wipes": [
-            "storage"
-          ]
-        }
-      },
-      "yanked": false
-    },
-    {
-      "version": "6.0.0-beta.1",
-      "fw_version": "6.0.0-beta.1",
-      "fw_build": "v6.0.0p-beta.1",
-      "commit": "e35b1d8169cc3208afdcf2fd10d50d02d8b8aadb",
-      "tag": "v6.0.0p-beta.1",
-      "channel": "beta",
-      "date": "2026-10-20",
-      "summary": "First beta of v6: updates from the MeatPi release list, a connected ESPNetLink updated from the WiCAN, J2534-1 ISO15765 and J1850 VPW.",
-      "notes": "wican_pro/firmware/notes/6.0.0-beta.1.md",
-      "image": {
-        "url": "https://github.com/meatpiHQ/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1/wican-fw_obd_pro_v6.0.0-beta.1.bin",
-        "size": 3832944,
-        "sha256": "ab3273d9c6d6cbbf227efa21c876e1f78b8575f9d258cfa02d4ce08e50b149b2",
-        "project_name": "wican-fw_obd_pro"
-      },
-      "flash_zip": {
-        "url": "https://github.com/meatpiHQ/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1/wican-fw_obd_pro_v6.0.0-beta.1.zip",
-        "size": 2326955,
-        "sha256": "1e9461a328c0ae9e80fe02904a725b15edb434475e1e0c0751c49edac8fbf146"
       },
       "bootloader": {
         "sha256": "c07fbff32d0bf85ddd598ba22a44fb39a7cdab1443918e3d290549e83e5fb430"
