@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-18T17:42:58Z",
+  "updated": "2026-12-18T21:18:42Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,10 +13,48 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1904"
+      "latest": "6.0.0-beta.1905"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.1905",
+      "fw_version": "6.0.0-beta.1905",
+      "fw_build": "v6.0.0p-beta.1905",
+      "commit": "b4cfeac4fc44a58ee2d241403e00d183eda5a053",
+      "tag": "v6.0.0p-beta.1905",
+      "channel": "alfa",
+      "date": "2026-12-18",
+      "summary": "Add-ons can read the unit's free memory, log numbers to the data logger, and keep their own files on the SD card.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.1905.md",
+      "image": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1905/wican-fw_obd_pro_v6.0.0-beta.1905.bin",
+        "size": 4730880,
+        "sha256": "b8ffb463b3ab482933a50516c01fce3dc451ac83d7869f71dbb3834a8e202cfd",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1905/wican-fw_obd_pro_v6.0.0-beta.1905.zip",
+        "size": 2924579,
+        "sha256": "3282b03cbc64ae71f03c6229d12e9faca1453a1210dd20e7cb649afd1850e4ea"
+      },
+      "bootloader": {
+        "sha256": "5921e2dfc4a1d33adf93b0d8db0d4188050907aae589666223f8a71f32b266a7"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.1904",
       "fw_version": "6.0.0-beta.1904",
