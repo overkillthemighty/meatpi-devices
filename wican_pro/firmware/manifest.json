@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-24T19:41:18Z",
+  "updated": "2026-12-25T03:14:15Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,10 +13,48 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1909"
+      "latest": "6.0.0-beta.1910"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.1910",
+      "fw_version": "6.0.0-beta.1910",
+      "fw_build": "v6.0.0p-beta.1910",
+      "commit": "3c0f39a71962e7e21a6ef94853c3ee54e3b141a7",
+      "tag": "v6.0.0p-beta.1910",
+      "channel": "alfa",
+      "date": "2026-12-25",
+      "summary": "On a metered network the Home Assistant push can send only chosen values, less often; clearer texts across the pages and docs.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.1910.md",
+      "image": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1910/wican-fw_obd_pro_v6.0.0-beta.1910.bin",
+        "size": 4747264,
+        "sha256": "fdca478a909446b632e18b45732138a71891b0e6a9f957d2075d86464a983ac7",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1910/wican-fw_obd_pro_v6.0.0-beta.1910.zip",
+        "size": 2935764,
+        "sha256": "1dd0957c15ef01b044dcf805dbd1f805615414860852585ac6075bc81861191c"
+      },
+      "bootloader": {
+        "sha256": "bd11e703cafec7ac454b30bacf1def493ac511bd94102c78c11dbd259f9ececf"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.1909",
       "fw_version": "6.0.0-beta.1909",
@@ -876,44 +914,6 @@
       },
       "bootloader": {
         "sha256": "bcdea4413f781ea2acdc6d0b88ae065ac8622c683208a1f540523b3976e5c0ef"
-      },
-      "layout": {
-        "md5": "35c16cb5677477a27c662bd912582329",
-        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
-      },
-      "layout_from": {
-        "225242e6822a60aa93a9a67abd9442ed": {
-          "migration": "wipe",
-          "wipes": [
-            "storage"
-          ]
-        }
-      },
-      "yanked": false
-    },
-    {
-      "version": "6.0.0-beta.4",
-      "fw_version": "6.0.0-beta.4",
-      "fw_build": "v6.0.0p-beta.4",
-      "commit": "3fbc944f32c0f2b213b6170c5734d4dbeb499367",
-      "tag": "v6.0.0p-beta.4",
-      "channel": "beta",
-      "date": "2026-10-25",
-      "summary": "Fourth beta of v6: an SD card the device cannot read (exFAT, cards over 32 GB) is named and formatted from the web UI.",
-      "notes": "wican_pro/firmware/notes/6.0.0-beta.4.md",
-      "image": {
-        "url": "https://github.com/meatpiHQ/meatpi-devices/releases/download/wican_pro-6.0.0-beta.4/wican-fw_obd_pro_v6.0.0-beta.4.bin",
-        "size": 3846384,
-        "sha256": "4363adfabb82b7a635af3945b1be77dfd973cfa68f24e117c864051a3194f65b",
-        "project_name": "wican-fw_obd_pro"
-      },
-      "flash_zip": {
-        "url": "https://github.com/meatpiHQ/meatpi-devices/releases/download/wican_pro-6.0.0-beta.4/wican-fw_obd_pro_v6.0.0-beta.4.zip",
-        "size": 2337056,
-        "sha256": "d8714b17d38614ab562ae1519dbbf8334d68c38fdb9e47eecd0bf812b6da743e"
-      },
-      "bootloader": {
-        "sha256": "fbf9af9f4b1674e02c777390570db747321b6ee2d7bd94013f02a0203db7dc10"
       },
       "layout": {
         "md5": "35c16cb5677477a27c662bd912582329",
