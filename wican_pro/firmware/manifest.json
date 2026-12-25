@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-25T03:14:15Z",
+  "updated": "2026-12-25T06:30:56Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,10 +13,48 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1910"
+      "latest": "6.0.0-beta.1911"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.1911",
+      "fw_version": "6.0.0-beta.1911",
+      "fw_build": "v6.0.0p-beta.1911",
+      "commit": "caf1c3076bedd6366c8a36f84d7999a3807e1cf5",
+      "tag": "v6.0.0p-beta.1911",
+      "channel": "alfa",
+      "date": "2026-12-25",
+      "summary": "Keeps the Home Assistant webhook secret out of the device log and adds the network lists to All Settings; small text fixes.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.1911.md",
+      "image": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1911/wican-fw_obd_pro_v6.0.0-beta.1911.bin",
+        "size": 4747264,
+        "sha256": "e4d839f13cf13283beb7f6b0c8d059d7b91b36727c40025b74e8b8705e2492db",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1911/wican-fw_obd_pro_v6.0.0-beta.1911.zip",
+        "size": 2935903,
+        "sha256": "3a0b5bc7632bb8c2b7430280d877014a3a69069213bf2362f7597c79579154e0"
+      },
+      "bootloader": {
+        "sha256": "6a16ff138fe25a668043347419771ca1601f5d45b61c087b53610745d560ba21"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.1910",
       "fw_version": "6.0.0-beta.1910",
@@ -876,44 +914,6 @@
       },
       "bootloader": {
         "sha256": "2b67f6fff9974d87d1e80045724360f33771cf6aceb6c540db47638dea39b125"
-      },
-      "layout": {
-        "md5": "35c16cb5677477a27c662bd912582329",
-        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
-      },
-      "layout_from": {
-        "225242e6822a60aa93a9a67abd9442ed": {
-          "migration": "wipe",
-          "wipes": [
-            "storage"
-          ]
-        }
-      },
-      "yanked": false
-    },
-    {
-      "version": "6.0.0-beta.5",
-      "fw_version": "6.0.0-beta.5",
-      "fw_build": "v6.0.0p-beta.5",
-      "commit": "ad62f0e8f709550c9a840dd3b9120beecdfed4b7",
-      "tag": "v6.0.0p-beta.5",
-      "channel": "beta",
-      "date": "2026-10-27",
-      "summary": "Fifth beta of v6: the Quick Setup asks which car first, a full factory reset, J2534 reprogramming ungated, profile CAN filters.",
-      "notes": "wican_pro/firmware/notes/6.0.0-beta.5.md",
-      "image": {
-        "url": "https://github.com/meatpiHQ/meatpi-devices/releases/download/wican_pro-6.0.0-beta.5/wican-fw_obd_pro_v6.0.0-beta.5.bin",
-        "size": 3881136,
-        "sha256": "32da1bb5d4d18dfc31c8c70132018020f1a31249546d0433ca2b7e61978ad24c",
-        "project_name": "wican-fw_obd_pro"
-      },
-      "flash_zip": {
-        "url": "https://github.com/meatpiHQ/meatpi-devices/releases/download/wican_pro-6.0.0-beta.5/wican-fw_obd_pro_v6.0.0-beta.5.zip",
-        "size": 2361213,
-        "sha256": "3245f6e51091a3d1df4cceb1f735c7fdfc2d88699e765433fc7f41d960744478"
-      },
-      "bootloader": {
-        "sha256": "bcdea4413f781ea2acdc6d0b88ae065ac8622c683208a1f540523b3976e5c0ef"
       },
       "layout": {
         "md5": "35c16cb5677477a27c662bd912582329",
