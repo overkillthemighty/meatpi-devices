@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-26T22:20:04Z",
+  "updated": "2026-12-26T23:15:38Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,10 +13,48 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1913"
+      "latest": "6.0.0-beta.1914"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.1914",
+      "fw_version": "6.0.0-beta.1914",
+      "fw_build": "v6.0.0p-beta.1914",
+      "commit": "c681fafac6b7a2cb55fcdeca755ef95bc608219f",
+      "tag": "v6.0.0p-beta.1914",
+      "channel": "alfa",
+      "date": "2026-12-26",
+      "summary": "Meshtastic radio keys can be pasted as the app shows them; a settings save now lists any keys it reset to defaults.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.1914.md",
+      "image": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1914/wican-fw_obd_pro_v6.0.0-beta.1914.bin",
+        "size": 4751360,
+        "sha256": "8ea3b3a638ae736d1bd9b42e24a6b82862936b59888a5d531afac8dbf0ada3c1",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1914/wican-fw_obd_pro_v6.0.0-beta.1914.zip",
+        "size": 2938773,
+        "sha256": "2cdd6b19771f2bf86155804ad19e99df7ab4545cff2430eabe870ad11c468808"
+      },
+      "bootloader": {
+        "sha256": "0b3dca36c9965bb7de9b67fc5b066b9b44af90c1c24564885aa24a3e16b0db78"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.1913",
       "fw_version": "6.0.0-beta.1913",
@@ -873,44 +911,6 @@
         "url": "https://github.com/meatpiHQ/meatpi-devices/releases/download/wican_pro-6.0.0-beta.14/wican-fw_obd_pro_v6.0.0-beta.14.zip",
         "size": 2573995,
         "sha256": "217f50b682f3cb48a96d0b9644632eb6ec5eec9dc52e6adf3d03f29d03fe10d0"
-      },
-      "bootloader": {
-        "sha256": "91f82998b716dc3ebfbc6188559e5fd5a676428730cf0cd5d53bc6e81a12a1b9"
-      },
-      "layout": {
-        "md5": "35c16cb5677477a27c662bd912582329",
-        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
-      },
-      "layout_from": {
-        "225242e6822a60aa93a9a67abd9442ed": {
-          "migration": "wipe",
-          "wipes": [
-            "storage"
-          ]
-        }
-      },
-      "yanked": false
-    },
-    {
-      "version": "6.0.0-beta.12",
-      "fw_version": "6.0.0-beta.12",
-      "fw_build": "v6.0.0p-beta.12",
-      "commit": "53bef801e1de2624badbf3b383d78f1a0ae8bde0",
-      "tag": "v6.0.0p-beta.12",
-      "channel": "beta",
-      "date": "2026-11-20",
-      "summary": "Twelfth beta: VW TP 2.0 and ISO 15765 flow control for J2534 tools, Windows driver 1.10.0, and an https rule post no longer restarts.",
-      "notes": "wican_pro/firmware/notes/6.0.0-beta.12.md",
-      "image": {
-        "url": "https://github.com/meatpiHQ/meatpi-devices/releases/download/wican_pro-6.0.0-beta.12/wican-fw_obd_pro_v6.0.0-beta.12.bin",
-        "size": 4180304,
-        "sha256": "3543e0fb077c2af7ac3f7f0407ea20286fa87c170c0164c3ed93168c6baa085b",
-        "project_name": "wican-fw_obd_pro"
-      },
-      "flash_zip": {
-        "url": "https://github.com/meatpiHQ/meatpi-devices/releases/download/wican_pro-6.0.0-beta.12/wican-fw_obd_pro_v6.0.0-beta.12.zip",
-        "size": 2562844,
-        "sha256": "b3c70666281d96c759f851635e507316e40f10248bcd8c668a5fe3f62d856bb7"
       },
       "bootloader": {
         "sha256": "91f82998b716dc3ebfbc6188559e5fd5a676428730cf0cd5d53bc6e81a12a1b9"
