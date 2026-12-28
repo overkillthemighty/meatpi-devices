@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-27T01:17:51Z",
+  "updated": "2026-12-28T03:10:17Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,10 +13,48 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1915"
+      "latest": "6.0.0-beta.1916"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.1916",
+      "fw_version": "6.0.0-beta.1916",
+      "fw_build": "v6.0.0p-beta.1916",
+      "commit": "0e88ea9d089d47dc21adfdb5ccbe73f45d7fc855",
+      "tag": "v6.0.0p-beta.1916",
+      "channel": "alfa",
+      "date": "2026-12-28",
+      "summary": "Fixes a memory leak that made add-ons near their memory limit crash and get turned off.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.1916.md",
+      "image": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1916/wican-fw_obd_pro_v6.0.0-beta.1916.bin",
+        "size": 4751360,
+        "sha256": "1b6d22c4ec4c251223b03fa763dc594b1ee68ba817cdaa4d7894f16573b4f4f8",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1916/wican-fw_obd_pro_v6.0.0-beta.1916.zip",
+        "size": 2938641,
+        "sha256": "73011ef381b8856c0e88b8201c3dab5225f5ab8fd66af756215f822fba70f54a"
+      },
+      "bootloader": {
+        "sha256": "fbfb974810bdc629fa480881c131c7e0e60db21f896785e53e2807d655314f6c"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.1915",
       "fw_version": "6.0.0-beta.1915",
@@ -876,44 +914,6 @@
       },
       "bootloader": {
         "sha256": "467329fea7ba5115ee9a6b8916b41e0b9688375713b2c7b06da156e91e9e1776"
-      },
-      "layout": {
-        "md5": "35c16cb5677477a27c662bd912582329",
-        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
-      },
-      "layout_from": {
-        "225242e6822a60aa93a9a67abd9442ed": {
-          "migration": "wipe",
-          "wipes": [
-            "storage"
-          ]
-        }
-      },
-      "yanked": false
-    },
-    {
-      "version": "6.0.0-beta.15",
-      "fw_version": "6.0.0-beta.15",
-      "fw_build": "v6.0.0p-beta.15",
-      "commit": "d2439fb3ea5e527af6a059e472fcc712ecfb8974",
-      "tag": "v6.0.0p-beta.15",
-      "channel": "beta",
-      "date": "2026-11-23",
-      "summary": "Fifteenth beta: the battery voltage in the drive log, why a push to Home Assistant failed, and fixes for can.send, raw PIDs and CAN filters.",
-      "notes": "wican_pro/firmware/notes/6.0.0-beta.15.md",
-      "image": {
-        "url": "https://github.com/meatpiHQ/meatpi-devices/releases/download/wican_pro-6.0.0-beta.15/wican-fw_obd_pro_v6.0.0-beta.15.bin",
-        "size": 4205536,
-        "sha256": "7a2aa7323498b22235d91e1d65e6accf490012a9562e8f43bebd7f5f75a430e3",
-        "project_name": "wican-fw_obd_pro"
-      },
-      "flash_zip": {
-        "url": "https://github.com/meatpiHQ/meatpi-devices/releases/download/wican_pro-6.0.0-beta.15/wican-fw_obd_pro_v6.0.0-beta.15.zip",
-        "size": 2579954,
-        "sha256": "8fed5318bb3fba7cc2947c833c700ce7ea0e81234daa4bb1caecf21bff28e93e"
-      },
-      "bootloader": {
-        "sha256": "9519339e4972bc4d054a39e831bd3975dc8436c86a6d447bf73e924d1c1127f3"
       },
       "layout": {
         "md5": "35c16cb5677477a27c662bd912582329",
