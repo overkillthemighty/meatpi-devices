@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-28T03:10:17Z",
+  "updated": "2026-12-28T05:37:07Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,10 +13,48 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1916"
+      "latest": "6.0.0-beta.1917"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.1917",
+      "fw_version": "6.0.0-beta.1917",
+      "fw_build": "v6.0.0p-beta.1917",
+      "commit": "0cd90d20fcf4fbfc272ab3733afa2ab553c3cae9",
+      "tag": "v6.0.0p-beta.1917",
+      "channel": "alfa",
+      "date": "2026-12-28",
+      "summary": "Add-ons are no longer stopped for time other work had the processor.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.1917.md",
+      "image": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1917/wican-fw_obd_pro_v6.0.0-beta.1917.bin",
+        "size": 4751360,
+        "sha256": "8bbe6b3961b4ee7787b17f94653e8395a8da25cc428d36529bb556756a88509e",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1917/wican-fw_obd_pro_v6.0.0-beta.1917.zip",
+        "size": 2939548,
+        "sha256": "16ccd9934fc42d32805e621b64cc9f06395724b49a5bff8fc64855714016a9bd"
+      },
+      "bootloader": {
+        "sha256": "8839d06fc745d1daa90819954f61d769536323c190c2cb6acbe92b040ec1456b"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.1916",
       "fw_version": "6.0.0-beta.1916",
@@ -876,44 +914,6 @@
       },
       "bootloader": {
         "sha256": "df974994cfe1ac437de97380987d85ceadddaa54fda6e0f1cc92ffd0ac22b053"
-      },
-      "layout": {
-        "md5": "35c16cb5677477a27c662bd912582329",
-        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
-      },
-      "layout_from": {
-        "225242e6822a60aa93a9a67abd9442ed": {
-          "migration": "wipe",
-          "wipes": [
-            "storage"
-          ]
-        }
-      },
-      "yanked": false
-    },
-    {
-      "version": "6.0.0-beta.16",
-      "fw_version": "6.0.0-beta.16",
-      "fw_build": "v6.0.0p-beta.16",
-      "commit": "a707b79f02192d3ceaf25c91a6cfccf24b8fd007",
-      "tag": "v6.0.0p-beta.16",
-      "channel": "beta",
-      "date": "2026-11-29",
-      "summary": "Sixteenth beta: CAN filters on MS, single-wire and CH CAN, app keys in place of the admin password, J2534 over Bluetooth, and many fixes.",
-      "notes": "wican_pro/firmware/notes/6.0.0-beta.16.md",
-      "image": {
-        "url": "https://github.com/meatpiHQ/meatpi-devices/releases/download/wican_pro-6.0.0-beta.16/wican-fw_obd_pro_v6.0.0-beta.16.bin",
-        "size": 4219760,
-        "sha256": "bebe1e7adc0fda762650752760efdf335b266a69fdf21f563eca0904bdd330b7",
-        "project_name": "wican-fw_obd_pro"
-      },
-      "flash_zip": {
-        "url": "https://github.com/meatpiHQ/meatpi-devices/releases/download/wican_pro-6.0.0-beta.16/wican-fw_obd_pro_v6.0.0-beta.16.zip",
-        "size": 2588640,
-        "sha256": "b3b2e0a30b8f423b35a96efee4ca6d870d7a3a2ddd6a5527943ed7daf62a70aa"
-      },
-      "bootloader": {
-        "sha256": "467329fea7ba5115ee9a6b8916b41e0b9688375713b2c7b06da156e91e9e1776"
       },
       "layout": {
         "md5": "35c16cb5677477a27c662bd912582329",
