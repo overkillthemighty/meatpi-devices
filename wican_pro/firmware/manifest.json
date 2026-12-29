@@ -25,7 +25,7 @@
       "tag": "v6.0.0p-beta.1927",
       "channel": "alfa",
       "date": "2026-12-29",
-      "summary": "The built-in Meshtastic link is removed (add-on not published yet), the script value limit is a setting, and the page reloads after updates.",
+      "summary": "The built-in Meshtastic link is replaced by the Meshtastic add-on, the script value limit is a setting, and the page reloads after updates.",
       "notes": "wican_pro/firmware/notes/6.0.0-beta.1927.md",
       "image": {
         "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1927/wican-fw_obd_pro_v6.0.0-beta.1927.bin",
