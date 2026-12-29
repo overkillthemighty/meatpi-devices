@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-28T07:29:45Z",
+  "updated": "2026-12-29T03:16:28Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,10 +13,48 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1918"
+      "latest": "6.0.0-beta.1919"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.1919",
+      "fw_version": "6.0.0-beta.1919",
+      "fw_build": "v6.0.0p-beta.1919",
+      "commit": "53f9a4872f6973059df3e0d3550262b2df552a48",
+      "tag": "v6.0.0p-beta.1919",
+      "channel": "alfa",
+      "date": "2026-12-29",
+      "summary": "Add-ons are no longer stopped and restarted when the unit is briefly busy with other work.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.1919.md",
+      "image": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1919/wican-fw_obd_pro_v6.0.0-beta.1919.bin",
+        "size": 4755456,
+        "sha256": "3804c7501097f644e3c8d3be5d964825028af133551394c18eacb9c3a16c1f28",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1919/wican-fw_obd_pro_v6.0.0-beta.1919.zip",
+        "size": 2940774,
+        "sha256": "be3c27ca0618a0ee753eed1afd403a309b2cf720ef25e68700dd49b5620abd9d"
+      },
+      "bootloader": {
+        "sha256": "b143a3ed43d961e83c011833ff58593a155f9228738a026e402c6b126f9e3873"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.1918",
       "fw_version": "6.0.0-beta.1918",
@@ -876,44 +914,6 @@
       },
       "bootloader": {
         "sha256": "c47011ae2ea6cd7b48366ba035ba654607869fd52f395c8a2931e54fe71024b3"
-      },
-      "layout": {
-        "md5": "35c16cb5677477a27c662bd912582329",
-        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
-      },
-      "layout_from": {
-        "225242e6822a60aa93a9a67abd9442ed": {
-          "migration": "wipe",
-          "wipes": [
-            "storage"
-          ]
-        }
-      },
-      "yanked": false
-    },
-    {
-      "version": "6.0.0-beta.1701",
-      "fw_version": "6.0.0-beta.1701",
-      "fw_build": "v6.0.0p-beta.1701",
-      "commit": "ef4bb9f2ea757a17a6e5d9108f09a28b3c201d10",
-      "tag": "v6.0.0p-beta.1701",
-      "channel": "alfa",
-      "date": "2026-12-15",
-      "summary": "First volt-build release, signed with the fork's key: status providers, a Status LED page, and Meshtastic over USB.",
-      "notes": "wican_pro/firmware/notes/6.0.0-beta.1701.md",
-      "image": {
-        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1701/wican-fw_obd_pro_v6.0.0-beta.1701.bin",
-        "size": 4608000,
-        "sha256": "6d67bb7a90f5415a16fc28c0bf1442e18d93a9c3b4c9bc4557b43d1b6187cb17",
-        "project_name": "wican-fw_obd_pro"
-      },
-      "flash_zip": {
-        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1701/wican-fw_obd_pro_v6.0.0-beta.1701.zip",
-        "size": 2845900,
-        "sha256": "a3962ea70eaf0ba811b1126e2f920a9bc026e466e136b765c3d644b6ad41ae56"
-      },
-      "bootloader": {
-        "sha256": "ee5e77f562aa1887ce0bdc3518fad727a59f3aa6926568a63991667622447d18"
       },
       "layout": {
         "md5": "35c16cb5677477a27c662bd912582329",
