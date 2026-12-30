@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-30T21:15:42Z",
+  "updated": "2026-12-30T21:26:02Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,10 +13,48 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1928"
+      "latest": "6.0.0-beta.1930"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.1930",
+      "fw_version": "6.0.0-beta.1930",
+      "fw_build": "v6.0.0p-beta.1930",
+      "commit": "77c2eee8ff74d1307aeb88696fc47d08890b660c",
+      "tag": "v6.0.0p-beta.1930",
+      "channel": "alfa",
+      "date": "2026-12-30",
+      "summary": "Add-ons can connect to Bluetooth devices that need no pairing. Replaces 1929, which crashed at boot with Bluetooth on.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.1930.md",
+      "image": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1930/wican-fw_obd_pro_v6.0.0-beta.1930.bin",
+        "size": 4800512,
+        "sha256": "2be3169c4fcf10783db5f9833fb3707a5d6f17016cc3c4037029507d4f2f7ba0",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1930/wican-fw_obd_pro_v6.0.0-beta.1930.zip",
+        "size": 2970854,
+        "sha256": "841e3399c5d20652cce629e63a25ea0bc302776abe4b487f8a37becd6f958cc6"
+      },
+      "bootloader": {
+        "sha256": "dcf2a6282f32ff58afab64565573d10f965dde35ce030faf4f7cfede403e95b7"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.1929",
       "fw_version": "6.0.0-beta.1929",
