@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-30T20:32:27Z",
+  "updated": "2026-12-30T21:15:42Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,7 +13,7 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1929"
+      "latest": "6.0.0-beta.1928"
     }
   },
   "releases": [
@@ -53,7 +53,8 @@
           ]
         }
       },
-      "yanked": false
+      "yanked": true,
+      "yank_reason": "Crashes at boot when Bluetooth is on, and the WiCAN rolls back to 1928. A fixed release follows."
     },
     {
       "version": "6.0.0-beta.1928",
