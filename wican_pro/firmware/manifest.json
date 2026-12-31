@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-31T03:09:50Z",
+  "updated": "2026-12-31T18:38:50Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,10 +13,48 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1932"
+      "latest": "6.0.0-beta.1935"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.1935",
+      "fw_version": "6.0.0-beta.1935",
+      "fw_build": "v6.0.0p-beta.1935",
+      "commit": "7d2c40649c123da3a9589d9ee2d9755101f05362",
+      "tag": "v6.0.0p-beta.1935",
+      "channel": "alfa",
+      "date": "2026-12-31",
+      "summary": "Add-ons can list what a Bluetooth or USB device offers and use standard encryption. Many stability fixes and a clearer UI.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.1935.md",
+      "image": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1935/wican-fw_obd_pro_v6.0.0-beta.1935.bin",
+        "size": 4861952,
+        "sha256": "8f75b35c6eb1bc91414e01b983d1b1f17b345e51e8e13afaf0c8b7efba521d13",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1935/wican-fw_obd_pro_v6.0.0-beta.1935.zip",
+        "size": 3009307,
+        "sha256": "2900b9d0f2e9a54c5ed9c7bccdf42e126bfc09bbd62b99ae0d39f329c3f05999"
+      },
+      "bootloader": {
+        "sha256": "52fc93579c68dfd8731f3068c2799b0e1e372404fa7e60d7b3f8078d189ded90"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.1932",
       "fw_version": "6.0.0-beta.1932",
@@ -915,44 +953,6 @@
       },
       "bootloader": {
         "sha256": "e582b793c38cc2907c3d11fce35599f9bbda6fbd4ed297fc5fba9f382df6724f"
-      },
-      "layout": {
-        "md5": "35c16cb5677477a27c662bd912582329",
-        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
-      },
-      "layout_from": {
-        "225242e6822a60aa93a9a67abd9442ed": {
-          "migration": "wipe",
-          "wipes": [
-            "storage"
-          ]
-        }
-      },
-      "yanked": false
-    },
-    {
-      "version": "6.0.0-beta.1901",
-      "fw_version": "6.0.0-beta.1901",
-      "fw_build": "v6.0.0p-beta.1901",
-      "commit": "303f87fb53f5f8302f4d71c2ba4a3786e9cf5622",
-      "tag": "v6.0.0p-beta.1901",
-      "channel": "alfa",
-      "date": "2026-12-18",
-      "summary": "MeatPi's 6.0.0-beta.19 merged in, without the mandatory admin password. Add-ons and the mesh link are unchanged.",
-      "notes": "wican_pro/firmware/notes/6.0.0-beta.1901.md",
-      "image": {
-        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1901/wican-fw_obd_pro_v6.0.0-beta.1901.bin",
-        "size": 4718592,
-        "sha256": "937a4ea3b18d35b56f827dd6f728e214a1979f485bb194fd913469f8eec3b023",
-        "project_name": "wican-fw_obd_pro"
-      },
-      "flash_zip": {
-        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1901/wican-fw_obd_pro_v6.0.0-beta.1901.zip",
-        "size": 2917321,
-        "sha256": "5d1fc36bd7943112e39100d6535492da046c898917996ece7681ec958f5b7713"
-      },
-      "bootloader": {
-        "sha256": "542da2aa8c4acd697a20ccdbca32e6a1db31c0154030640798f61f474540375e"
       },
       "layout": {
         "md5": "35c16cb5677477a27c662bd912582329",
