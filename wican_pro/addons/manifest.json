@@ -3,8 +3,52 @@
   "kind": "addons",
   "device_type": "wican_pro",
   "source_repo": "overkillthemighty/wican-addons",
-  "updated": "2026-12-31T18:40:00Z",
+  "updated": "2026-12-31T18:40:42Z",
   "addons": [
+    {
+      "id": "alpicool",
+      "name": "Alpicool fridges",
+      "summary": "Alpicool 12 V fridges over Bluetooth: temperatures and voltage, and optional on/off and temperature commands.",
+      "homepage": "https://github.com/overkillthemighty/wican-addons/tree/main/addons/alpicool",
+      "channels": {
+        "stable": {
+          "latest": ""
+        },
+        "beta": {
+          "latest": ""
+        },
+        "alfa": {
+          "latest": "0.1.0"
+        }
+      },
+      "releases": [
+        {
+          "version": "0.1.0",
+          "channel": "alfa",
+          "date": "2026-12-31",
+          "summary": "First release. Reads Alpicool 12 V fridges over Bluetooth; switches them and sets their temperature once you allow commands.",
+          "notes": "wican_pro/addons/notes/alpicool/0.1.0.md",
+          "min_fw": "6.0.0-beta.1935",
+          "permissions": [
+            "ble.connect",
+            "publish",
+            "sd"
+          ],
+          "resources": {
+            "psram_kb": 112,
+            "sd_kb": 64,
+            "internal_kb": 0,
+            "cpu": "low"
+          },
+          "package": {
+            "url": "https://github.com/overkillthemighty/wican-addons/releases/download/alpicool-0.1.0/alpicool-0.1.0.wca",
+            "size": 30720,
+            "sha256": "32d73dc2ac00d618b248b3a8e557ac5f620bd62d4e4adeae2ca69d2373f12821"
+          },
+          "yanked": false
+        }
+      ]
+    },
     {
       "id": "meshtastic",
       "name": "Meshtastic link",
