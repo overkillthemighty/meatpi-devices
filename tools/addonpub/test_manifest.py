@@ -93,6 +93,7 @@ class Schema(unittest.TestCase):
         ok = ["serial", "serial:303a:1001", "values.read", "events.read", "store", "secrets",
               "logger", "sd", "ble.state", "ble.scan", "ble.connect", "publish"]
         self.assertEqual(m.perm_problems(ok), [])
+        self.assertEqual(m.perm_problems(["usb.info"]), [])
         self.assertTrue(m.perm_problems(["serial:12345:1"]))
         self.assertTrue(m.perm_problems(["serial:zz:1"]))
         self.assertTrue(m.perm_problems(["x" * 32]))
