@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-31T20:44:58Z",
+  "updated": "2026-12-31T21:04:18Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,10 +13,48 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1936"
+      "latest": "6.0.0-beta.1937"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.1937",
+      "fw_version": "6.0.0-beta.1937",
+      "fw_build": "v6.0.0p-beta.1937",
+      "commit": "31afd931f4d9f600fd93087763d42c11f0f2e9bd",
+      "tag": "v6.0.0p-beta.1937",
+      "channel": "alfa",
+      "date": "2026-12-31",
+      "summary": "Room for 16 add-on actions in total, up from 8, so more add-ons with actions can run together.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.1937.md",
+      "image": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1937/wican-fw_obd_pro_v6.0.0-beta.1937.bin",
+        "size": 4861952,
+        "sha256": "027af75c4b15e5ed954888a60932516a9f6694abe2fa21537149b3f2feec2915",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1937/wican-fw_obd_pro_v6.0.0-beta.1937.zip",
+        "size": 3010266,
+        "sha256": "d714ba0bc451b803e0de2743e24357f7c9b3d33326c33b1ca32a55e257b5a0c1"
+      },
+      "bootloader": {
+        "sha256": "069bcb35d7acabb7ff8331522f78fcc9a9e7a1ea5f87bb694716442b8e2fe622"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.1936",
       "fw_version": "6.0.0-beta.1936",
@@ -915,44 +953,6 @@
       },
       "bootloader": {
         "sha256": "b493dee707eb8dfe08afc147bae5024c441dec5fd1e5e6d452015ff2401626e6"
-      },
-      "layout": {
-        "md5": "35c16cb5677477a27c662bd912582329",
-        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
-      },
-      "layout_from": {
-        "225242e6822a60aa93a9a67abd9442ed": {
-          "migration": "wipe",
-          "wipes": [
-            "storage"
-          ]
-        }
-      },
-      "yanked": false
-    },
-    {
-      "version": "6.0.0-beta.1903",
-      "fw_version": "6.0.0-beta.1903",
-      "fw_build": "v6.0.0p-beta.1903",
-      "commit": "e8a200218dbe58112b7efe66ffa71aa3a193ec7a",
-      "tag": "v6.0.0p-beta.1903",
-      "channel": "alfa",
-      "date": "2026-12-18",
-      "summary": "Recovery mode in two levels before the park, rules kept at boot, a park that retries, and an off switch on the SD card.",
-      "notes": "wican_pro/firmware/notes/6.0.0-beta.1903.md",
-      "image": {
-        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1903/wican-fw_obd_pro_v6.0.0-beta.1903.bin",
-        "size": 4722688,
-        "sha256": "f39cff2fed5e3c00dcd97264375f4e816788dad5732925b92986175d2ae20218",
-        "project_name": "wican-fw_obd_pro"
-      },
-      "flash_zip": {
-        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1903/wican-fw_obd_pro_v6.0.0-beta.1903.zip",
-        "size": 2920897,
-        "sha256": "8029fd75e91ccc0213a1e777f67796ea427cc4932c73b52094ae0cdac46ca688"
-      },
-      "bootloader": {
-        "sha256": "fadd9e21d1b0595341f9e9ef5f796ff29a4dc4f06c1d921c0f93c01149d91709"
       },
       "layout": {
         "md5": "35c16cb5677477a27c662bd912582329",
