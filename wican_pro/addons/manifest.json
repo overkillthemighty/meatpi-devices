@@ -3,7 +3,7 @@
   "kind": "addons",
   "device_type": "wican_pro",
   "source_repo": "overkillthemighty/wican-addons",
-  "updated": "2026-12-31T03:10:42Z",
+  "updated": "2026-12-31T03:11:16Z",
   "addons": [
     {
       "id": "meshtastic",
@@ -18,10 +18,33 @@
           "latest": ""
         },
         "alfa": {
-          "latest": "0.1.4"
+          "latest": "0.1.5"
         }
       },
       "releases": [
+        {
+          "version": "0.1.5",
+          "channel": "alfa",
+          "date": "2026-12-31",
+          "summary": "A command can be in only one of the two command lists; one listed in both now asks for a code.",
+          "notes": "wican_pro/addons/notes/meshtastic/0.1.5.md",
+          "min_fw": "6.0.0-beta.1927",
+          "permissions": [
+            "serial",
+            "values.read"
+          ],
+          "resources": {
+            "psram_kb": 320,
+            "internal_kb": 0,
+            "cpu": "normal"
+          },
+          "package": {
+            "url": "https://github.com/overkillthemighty/wican-addons/releases/download/meshtastic-0.1.5/meshtastic-0.1.5.wca",
+            "size": 92160,
+            "sha256": "53d034a849ae279c5e9d83101ac12366cc8b5cd036ebbdff2ba0a49bb01b7d25"
+          },
+          "yanked": false
+        },
         {
           "version": "0.1.4",
           "channel": "alfa",
