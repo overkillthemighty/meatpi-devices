@@ -31,7 +31,8 @@ YANK_REASON_MAX = 200
 
 # addon_perm.c WORDS[] plus `serial` and `serial:VID:PID` (addon_perm_add)
 PERMISSION_WORDS = ("values.read", "events.read", "store", "secrets", "logger", "sd",
-                    "ble.state", "ble.scan", "ble.connect", "publish", "usb.info")
+                    "ble.state", "ble.scan", "ble.connect", "ble.connect:picked", "publish",
+                    "usb.info")
 RESOURCE_KEYS = ("psram_kb", "internal_kb", "sd_kb", "cpu")
 CPU_CLASSES = ("low", "normal")
 
