@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-31T18:38:50Z",
+  "updated": "2026-12-31T20:44:58Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,10 +13,48 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1935"
+      "latest": "6.0.0-beta.1936"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.1936",
+      "fw_version": "6.0.0-beta.1936",
+      "fw_build": "v6.0.0p-beta.1936",
+      "commit": "de4504d350789e18233196a03e57602d3ebab2d2",
+      "tag": "v6.0.0p-beta.1936",
+      "channel": "alfa",
+      "date": "2026-12-31",
+      "summary": "Add-ons can receive every Bluetooth notification in order, for devices that send long messages, such as EcoFlow power stations.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.1936.md",
+      "image": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1936/wican-fw_obd_pro_v6.0.0-beta.1936.bin",
+        "size": 4861952,
+        "sha256": "6325371027de0c81418db1a5ca8c9e57ef34c5a6e1f05162ba89a452033dce86",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1936/wican-fw_obd_pro_v6.0.0-beta.1936.zip",
+        "size": 3010375,
+        "sha256": "99d122fd98620a5ca50a0572c989d92acdeaa8f490604afb00266e15fa68e422"
+      },
+      "bootloader": {
+        "sha256": "e1570f201b07d3a729695d5843493a986269d13014702f921706cecb983911fb"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.1935",
       "fw_version": "6.0.0-beta.1935",
@@ -915,44 +953,6 @@
       },
       "bootloader": {
         "sha256": "fadd9e21d1b0595341f9e9ef5f796ff29a4dc4f06c1d921c0f93c01149d91709"
-      },
-      "layout": {
-        "md5": "35c16cb5677477a27c662bd912582329",
-        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
-      },
-      "layout_from": {
-        "225242e6822a60aa93a9a67abd9442ed": {
-          "migration": "wipe",
-          "wipes": [
-            "storage"
-          ]
-        }
-      },
-      "yanked": false
-    },
-    {
-      "version": "6.0.0-beta.1902",
-      "fw_version": "6.0.0-beta.1902",
-      "fw_build": "v6.0.0p-beta.1902",
-      "commit": "eec7b09e48deea1ec7505dc9fe43b4842c89504e",
-      "tag": "v6.0.0p-beta.1902",
-      "channel": "alfa",
-      "date": "2026-12-18",
-      "summary": "Recovery mode. After a crash, add-ons are registered but not started until you clear it, so a unit an add-on took down comes back.",
-      "notes": "wican_pro/firmware/notes/6.0.0-beta.1902.md",
-      "image": {
-        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1902/wican-fw_obd_pro_v6.0.0-beta.1902.bin",
-        "size": 4722688,
-        "sha256": "1d9b5881bbc25782764dd12fb8c1ecc4cd8d38b5ed533f3a96ffb40614c81919",
-        "project_name": "wican-fw_obd_pro"
-      },
-      "flash_zip": {
-        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1902/wican-fw_obd_pro_v6.0.0-beta.1902.zip",
-        "size": 2918975,
-        "sha256": "befccad3bb275e36d939da69bfcdb2da08efb55ed12b0390a30f818c222a11b7"
-      },
-      "bootloader": {
-        "sha256": "e582b793c38cc2907c3d11fce35599f9bbda6fbd4ed297fc5fba9f382df6724f"
       },
       "layout": {
         "md5": "35c16cb5677477a27c662bd912582329",
