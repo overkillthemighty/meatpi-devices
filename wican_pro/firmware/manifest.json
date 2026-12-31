@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-30T21:26:02Z",
+  "updated": "2026-12-31T03:09:50Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,10 +13,48 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1930"
+      "latest": "6.0.0-beta.1932"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.1932",
+      "fw_version": "6.0.0-beta.1932",
+      "fw_build": "v6.0.0p-beta.1932",
+      "commit": "dad591fc61b0a007a634d5fea968f77a193118de",
+      "tag": "v6.0.0p-beta.1932",
+      "channel": "alfa",
+      "date": "2026-12-31",
+      "summary": "The WiCAN checks for add-on updates and installs them from the Add-ons page, like firmware updates.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.1932.md",
+      "image": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1932/wican-fw_obd_pro_v6.0.0-beta.1932.bin",
+        "size": 4841472,
+        "sha256": "17aa83f64953c937c403e8e0ea402f87b66daf20d2032d72a0538ebea42762a5",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1932/wican-fw_obd_pro_v6.0.0-beta.1932.zip",
+        "size": 2997385,
+        "sha256": "9c0ea27b0e9f01e31b1186f764d1e7124948bc505424731274afdb1c27b07e15"
+      },
+      "bootloader": {
+        "sha256": "f7d17804484037ce8d4c66e7967d130d7b6ae9748f13e41518c10a7665df294c"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.1930",
       "fw_version": "6.0.0-beta.1930",
@@ -915,44 +953,6 @@
       },
       "bootloader": {
         "sha256": "542da2aa8c4acd697a20ccdbca32e6a1db31c0154030640798f61f474540375e"
-      },
-      "layout": {
-        "md5": "35c16cb5677477a27c662bd912582329",
-        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
-      },
-      "layout_from": {
-        "225242e6822a60aa93a9a67abd9442ed": {
-          "migration": "wipe",
-          "wipes": [
-            "storage"
-          ]
-        }
-      },
-      "yanked": false
-    },
-    {
-      "version": "6.0.0-beta.1706",
-      "fw_version": "6.0.0-beta.1706",
-      "fw_build": "v6.0.0p-beta.1706",
-      "commit": "42f7b133cc99b34dfbee6cb510ff82ad0fa254d8",
-      "tag": "v6.0.0p-beta.1706",
-      "channel": "alfa",
-      "date": "2026-12-18",
-      "summary": "Add-ons get permissions (default deny), helpers and USB serial access. The mesh link takes the USB port the same way.",
-      "notes": "wican_pro/firmware/notes/6.0.0-beta.1706.md",
-      "image": {
-        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1706/wican-fw_obd_pro_v6.0.0-beta.1706.bin",
-        "size": 4673536,
-        "sha256": "b1da2d3c2dd887435b43b69a8a00618e3b343e69a53245ae2277c3dc541f5b99",
-        "project_name": "wican-fw_obd_pro"
-      },
-      "flash_zip": {
-        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1706/wican-fw_obd_pro_v6.0.0-beta.1706.zip",
-        "size": 2884463,
-        "sha256": "a6699c975295a3613f4f6c5bb532e9816ffe7036964c85108863a2cdb7602528"
-      },
-      "bootloader": {
-        "sha256": "d1a650670048e2893d661c08bc275a15c16f307c61bcba3df8a37365c7af8b61"
       },
       "layout": {
         "md5": "35c16cb5677477a27c662bd912582329",
