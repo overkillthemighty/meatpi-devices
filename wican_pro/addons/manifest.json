@@ -3,7 +3,7 @@
   "kind": "addons",
   "device_type": "wican_pro",
   "source_repo": "overkillthemighty/wican-addons",
-  "updated": "2026-12-31T18:40:42Z",
+  "updated": "2026-12-31T20:46:06Z",
   "addons": [
     {
       "id": "alpicool",
@@ -44,6 +44,50 @@
             "url": "https://github.com/overkillthemighty/wican-addons/releases/download/alpicool-0.1.0/alpicool-0.1.0.wca",
             "size": 30720,
             "sha256": "32d73dc2ac00d618b248b3a8e557ac5f620bd62d4e4adeae2ca69d2373f12821"
+          },
+          "yanked": false
+        }
+      ]
+    },
+    {
+      "id": "ecoflow",
+      "name": "EcoFlow Delta 3 Plus",
+      "summary": "EcoFlow Delta 3 Plus over Bluetooth: battery, power in and out, and optional output switching.",
+      "homepage": "https://github.com/overkillthemighty/wican-addons/tree/main/addons/ecoflow",
+      "channels": {
+        "stable": {
+          "latest": ""
+        },
+        "beta": {
+          "latest": ""
+        },
+        "alfa": {
+          "latest": "0.1.0"
+        }
+      },
+      "releases": [
+        {
+          "version": "0.1.0",
+          "channel": "alfa",
+          "date": "2026-12-31",
+          "summary": "First release, not yet tried on a real station. Reads an EcoFlow Delta 3 Plus over Bluetooth and switches its outputs.",
+          "notes": "wican_pro/addons/notes/ecoflow/0.1.0.md",
+          "min_fw": "6.0.0-beta.1936",
+          "permissions": [
+            "ble.connect",
+            "publish",
+            "sd"
+          ],
+          "resources": {
+            "psram_kb": 384,
+            "sd_kb": 256,
+            "internal_kb": 0,
+            "cpu": "normal"
+          },
+          "package": {
+            "url": "https://github.com/overkillthemighty/wican-addons/releases/download/ecoflow-0.1.0/ecoflow-0.1.0.wca",
+            "size": 102400,
+            "sha256": "fcc0a8b5a6df3b49a74e5be9e5acb71bdfe227d3ff95276a2e9018c7e72ba1a4"
           },
           "yanked": false
         }
