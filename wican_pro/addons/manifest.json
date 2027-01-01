@@ -3,7 +3,7 @@
   "kind": "addons",
   "device_type": "wican_pro",
   "source_repo": "overkillthemighty/wican-addons",
-  "updated": "2027-01-01T06:52:42Z",
+  "updated": "2027-01-01T06:57:08Z",
   "addons": [
     {
       "id": "alpicool",
@@ -272,6 +272,49 @@
             "url": "https://github.com/overkillthemighty/wican-addons/releases/download/probe-0.1.0/probe-0.1.0.wca",
             "size": 10240,
             "sha256": "4a68b09d2aba64ecb21e2b255c90fcd0be010347c2543ebd8d740a3956815339"
+          },
+          "yanked": false
+        }
+      ]
+    },
+    {
+      "id": "ridgid",
+      "name": "RIDGID OCTANE batteries",
+      "summary": "RIDGID 18V OCTANE batteries over Bluetooth: charge, voltage and temperature.",
+      "homepage": "https://github.com/overkillthemighty/wican-addons/tree/main/addons/ridgid",
+      "channels": {
+        "stable": {
+          "latest": ""
+        },
+        "beta": {
+          "latest": ""
+        },
+        "alfa": {
+          "latest": "0.2.0"
+        }
+      },
+      "releases": [
+        {
+          "version": "0.2.0",
+          "channel": "alfa",
+          "date": "2027-01-01",
+          "summary": "First published version. Reads RIDGID 18V OCTANE batteries over Bluetooth and sends their charge, voltage and temperature to Home Assistant.",
+          "notes": "wican_pro/addons/notes/ridgid/0.2.0.md",
+          "min_fw": "6.0.0-beta.1939",
+          "permissions": [
+            "ble.scan",
+            "ble.connect",
+            "publish"
+          ],
+          "resources": {
+            "psram_kb": 72,
+            "internal_kb": 0,
+            "cpu": "low"
+          },
+          "package": {
+            "url": "https://github.com/overkillthemighty/wican-addons/releases/download/ridgid-0.2.0/ridgid-0.2.0.wca",
+            "size": 20480,
+            "sha256": "560096b9f419cc875603edd9c21a0357a67ef12ba0836968d7ee2cfab9108345"
           },
           "yanked": false
         }
