@@ -4,7 +4,7 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-12-31T21:04:18Z",
+  "updated": "2027-01-01T02:26:02Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
@@ -13,10 +13,48 @@
       "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.1937"
+      "latest": "6.0.0-beta.1939"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.1939",
+      "fw_version": "6.0.0-beta.1939",
+      "fw_build": "v6.0.0p-beta.1939",
+      "commit": "111c64f98af8ef578d74886612f0f854d332ea84",
+      "tag": "v6.0.0p-beta.1939",
+      "channel": "alfa",
+      "date": "2027-01-01",
+      "summary": "Add-on settings can search for Bluetooth devices. The Add-ons page loads again with no add-on installed.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.1939.md",
+      "image": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1939/wican-fw_obd_pro_v6.0.0-beta.1939.bin",
+        "size": 4874240,
+        "sha256": "dea278a526e743ee15b1c0ce01f14d63dbfa3ef5cd26426ad527a49aa054e905",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1939/wican-fw_obd_pro_v6.0.0-beta.1939.zip",
+        "size": 3017051,
+        "sha256": "376f641a0baf3bca7813054634fca87efdeacb0ccdcd3151c438b91596d51554"
+      },
+      "bootloader": {
+        "sha256": "2af137409c40d86895c694afa59c3e5e69d11b67f6b84bc8dc5fdce079644c1f"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.1937",
       "fw_version": "6.0.0-beta.1937",
@@ -915,44 +953,6 @@
       },
       "bootloader": {
         "sha256": "5921e2dfc4a1d33adf93b0d8db0d4188050907aae589666223f8a71f32b266a7"
-      },
-      "layout": {
-        "md5": "35c16cb5677477a27c662bd912582329",
-        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
-      },
-      "layout_from": {
-        "225242e6822a60aa93a9a67abd9442ed": {
-          "migration": "wipe",
-          "wipes": [
-            "storage"
-          ]
-        }
-      },
-      "yanked": false
-    },
-    {
-      "version": "6.0.0-beta.1904",
-      "fw_version": "6.0.0-beta.1904",
-      "fw_build": "v6.0.0p-beta.1904",
-      "commit": "4fde0aa4ffbc975411eec833fe4d4ec56a27570a",
-      "tag": "v6.0.0p-beta.1904",
-      "channel": "alfa",
-      "date": "2026-12-18",
-      "summary": "Fixes the add-on crash of 2026-12-18. A script that uses a builtin's name, such as def open(), no longer resets the unit.",
-      "notes": "wican_pro/firmware/notes/6.0.0-beta.1904.md",
-      "image": {
-        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1904/wican-fw_obd_pro_v6.0.0-beta.1904.bin",
-        "size": 4722688,
-        "sha256": "34b8c5896d3e93b04197e6ddf3399aaf995369d2367f1826460891ca34e88970",
-        "project_name": "wican-fw_obd_pro"
-      },
-      "flash_zip": {
-        "url": "https://github.com/overkillthemighty/meatpi-devices/releases/download/wican_pro-6.0.0-beta.1904/wican-fw_obd_pro_v6.0.0-beta.1904.zip",
-        "size": 2920984,
-        "sha256": "dc5ae599dc17377e99eeba8b7fc6a64a19ba1ce9184cb87fba11c9e3da94c100"
-      },
-      "bootloader": {
-        "sha256": "b493dee707eb8dfe08afc147bae5024c441dec5fd1e5e6d452015ff2401626e6"
       },
       "layout": {
         "md5": "35c16cb5677477a27c662bd912582329",
