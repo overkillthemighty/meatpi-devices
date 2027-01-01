@@ -3,7 +3,7 @@
   "kind": "addons",
   "device_type": "wican_pro",
   "source_repo": "overkillthemighty/wican-addons",
-  "updated": "2027-01-01T02:41:00Z",
+  "updated": "2027-01-01T02:41:28Z",
   "addons": [
     {
       "id": "alpicool",
@@ -87,10 +87,35 @@
           "latest": ""
         },
         "alfa": {
-          "latest": "0.1.0"
+          "latest": "0.2.0"
         }
       },
       "releases": [
+        {
+          "version": "0.2.0",
+          "channel": "alfa",
+          "date": "2027-01-01",
+          "summary": "Pick the station with Find device instead of typing its Bluetooth address. The add-on connects only to the station you picked.",
+          "notes": "wican_pro/addons/notes/ecoflow/0.2.0.md",
+          "min_fw": "6.0.0-beta.1939",
+          "permissions": [
+            "ble.connect:picked",
+            "publish",
+            "sd"
+          ],
+          "resources": {
+            "psram_kb": 384,
+            "sd_kb": 256,
+            "internal_kb": 0,
+            "cpu": "normal"
+          },
+          "package": {
+            "url": "https://github.com/overkillthemighty/wican-addons/releases/download/ecoflow-0.2.0/ecoflow-0.2.0.wca",
+            "size": 102400,
+            "sha256": "873b74d0deec0dcd51ffc321cf2f8eb520f1edded947851a9c6ec53e5037be52"
+          },
+          "yanked": false
+        },
         {
           "version": "0.1.0",
           "channel": "alfa",
