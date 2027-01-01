@@ -3,7 +3,7 @@
   "kind": "addons",
   "device_type": "wican_pro",
   "source_repo": "overkillthemighty/wican-addons",
-  "updated": "2026-12-31T20:46:06Z",
+  "updated": "2027-01-01T02:41:00Z",
   "addons": [
     {
       "id": "alpicool",
@@ -18,10 +18,35 @@
           "latest": ""
         },
         "alfa": {
-          "latest": "0.1.0"
+          "latest": "0.2.0"
         }
       },
       "releases": [
+        {
+          "version": "0.2.0",
+          "channel": "alfa",
+          "date": "2027-01-01",
+          "summary": "Pick the fridge with Find device instead of typing its Bluetooth address. The add-on connects only to the fridge you picked.",
+          "notes": "wican_pro/addons/notes/alpicool/0.2.0.md",
+          "min_fw": "6.0.0-beta.1939",
+          "permissions": [
+            "ble.connect:picked",
+            "publish",
+            "sd"
+          ],
+          "resources": {
+            "psram_kb": 112,
+            "sd_kb": 64,
+            "internal_kb": 0,
+            "cpu": "low"
+          },
+          "package": {
+            "url": "https://github.com/overkillthemighty/wican-addons/releases/download/alpicool-0.2.0/alpicool-0.2.0.wca",
+            "size": 30720,
+            "sha256": "f8a3bdf8d4b475e257ebd94979a355eeb0dccfdc5f0cda7b4709f13fc64a09c3"
+          },
+          "yanked": false
+        },
         {
           "version": "0.1.0",
           "channel": "alfa",
