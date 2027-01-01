@@ -3,7 +3,7 @@
   "kind": "addons",
   "device_type": "wican_pro",
   "source_repo": "overkillthemighty/wican-addons",
-  "updated": "2027-01-01T02:41:28Z",
+  "updated": "2027-01-01T06:52:42Z",
   "addons": [
     {
       "id": "alpicool",
@@ -221,10 +221,35 @@
           "latest": ""
         },
         "alfa": {
-          "latest": "0.1.0"
+          "latest": "0.2.0"
         }
       },
       "releases": [
+        {
+          "version": "0.2.0",
+          "channel": "alfa",
+          "date": "2027-01-01",
+          "summary": "Pick the device with Find device instead of typing its Bluetooth address. The add-on connects only to the device you picked.",
+          "notes": "wican_pro/addons/notes/probe/0.2.0.md",
+          "min_fw": "6.0.0-beta.1939",
+          "permissions": [
+            "usb.info",
+            "ble.connect:picked",
+            "sd"
+          ],
+          "resources": {
+            "psram_kb": 128,
+            "internal_kb": 0,
+            "cpu": "low",
+            "sd_kb": 1024
+          },
+          "package": {
+            "url": "https://github.com/overkillthemighty/wican-addons/releases/download/probe-0.2.0/probe-0.2.0.wca",
+            "size": 10240,
+            "sha256": "037b5f52cdef497539c209494b03e7552aec8c9b406a28d7ccd63e722fef3764"
+          },
+          "yanked": false
+        },
         {
           "version": "0.1.0",
           "channel": "alfa",
